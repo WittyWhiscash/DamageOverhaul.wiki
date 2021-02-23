@@ -1,4 +1,4 @@
-# Add A New Damage Type
+# Add a New Damage Type
 
 For the most part, adding a new damage type is pretty simple and easy to implement into the database. In this example, we are going to add a damage type called "Poison". 
 
